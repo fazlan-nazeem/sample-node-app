@@ -12,7 +12,7 @@ source: dhi/node
 tag_definition_id: node/alpine-3.23/24
 
 destination: demonstrationorg/dhi-node
-tag_suffix: _<your-suffix>
+tag_suffix: _mar31
 # example tags: 24-alpine3.23_<your-suffix>, 24.14-alpine3.23_<your-suffix>, 24.14.1-alpine3.23_<your-suffix>
 
 platforms:
