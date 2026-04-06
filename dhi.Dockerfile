@@ -1,6 +1,6 @@
 
 # Stage 1: Build — install dependencies using the -dev variant (includes build tools)
-FROM demonstrationorg/dhi-node:24-alpine3.23-dev AS build
+FROM demonstrationorg/dhi-node:24-debian13-dev AS build
 
 WORKDIR /app
 
@@ -9,7 +9,7 @@ COPY package*.json ./
 RUN npm install --production
 
 # Stage 2: Production — copy only what's needed into the slim runtime image
-FROM demonstrationorg/dhi-node:24-alpine3.23
+FROM demonstrationorg/dhi-node:24-debian13
 
 WORKDIR /app
 
